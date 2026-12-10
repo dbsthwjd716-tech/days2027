@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 32" width="40" height="32" preserveAspectRatio="none">
+  <!-- 일기장 줄노트 배경 (32px 간격) -->
+  <rect width="40" height="32" fill="#fff"/>
+  <line x1="0" y1="31" x2="40" y2="31" stroke="#E4DAFF" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <!-- 로그인 화면 배경: 보라 그라데이션 하늘 + 구름 언덕 + 별 -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CDB8FF"/>
+      <stop offset=".55" stop-color="#EDE5FF"/>
+      <stop offset="1" stop-color="#F8F4FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <circle cx="1180" cy="150" r="70" fill="#FFF3B8" opacity=".8"/>
+  <circle cx="1205" cy="135" r="62" fill="#CDB8FF"/>
+  <g fill="#fff">
+    <path d="M160 120l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" opacity=".9"/>
+    <path d="M420 80l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" opacity=".8"/>
+    <path d="M920 110l5 11 11 5-11 5-5 11-5-11-11-5 11-5z" opacity=".85"/>
+    <path d="M1320 300l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" opacity=".7"/>
+    <path d="M90 360l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" opacity=".7"/>
+    <circle cx="640" cy="60" r="3"/><circle cx="1040" cy="230" r="3"/><circle cx="300" cy="250" r="2.5"/><circle cx="760" cy="200" r="2"/>
+  </g>
+  <path d="M0 700 Q180 600 360 680 T720 660 T1080 670 T1440 640 V900 H0Z" fill="#E2D6FF"/>
+  <path d="M0 770 Q240 690 480 760 T960 750 T1440 730 V900 H0Z" fill="#D3C2FF" opacity=".8"/>
+  <path d="M0 830 Q300 780 600 820 T1200 815 T1440 800 V900 H0Z" fill="#fff" opacity=".7"/>
+</svg>

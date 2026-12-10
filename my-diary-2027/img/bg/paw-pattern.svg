@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- 앱 전체 배경: 연보라 발바닥 + 작은 별 패턴 -->
+  <g fill="#7C5CFF" opacity=".07">
+    <g transform="translate(26 30) rotate(-18)">
+      <ellipse cx="0" cy="6" rx="8" ry="6.5"/>
+      <ellipse cx="-8" cy="-5" rx="3" ry="4"/><ellipse cx="-2.6" cy="-9" rx="3" ry="4"/>
+      <ellipse cx="3.6" cy="-9" rx="3" ry="4"/><ellipse cx="9" cy="-5" rx="3" ry="4"/>
+    </g>
+    <g transform="translate(88 86) rotate(16)">
+      <ellipse cx="0" cy="6" rx="8" ry="6.5"/>
+      <ellipse cx="-8" cy="-5" rx="3" ry="4"/><ellipse cx="-2.6" cy="-9" rx="3" ry="4"/>
+      <ellipse cx="3.6" cy="-9" rx="3" ry="4"/><ellipse cx="9" cy="-5" rx="3" ry="4"/>
+    </g>
+  </g>
+  <g fill="#FF6F9F" opacity=".12">
+    <path d="M90 22l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+    <path d="M28 92l1.5 3.5 3.5 1.5-3.5 1.5-1.5 3.5-1.5-3.5-3.5-1.5 3.5-1.5z"/>
+  </g>
+</svg>
