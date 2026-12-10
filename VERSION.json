@@ -1,0 +1,20 @@
+{
+  "app": "Aebon Purple Diary",
+  "version": "1.0.2",
+  "releaseDate": "2026-12-10",
+  "timezone": "Asia/Seoul",
+  "technology": "HTML + CSS + JavaScript (no build step)",
+  "firstPlanningYear": 2027,
+  "cloudConfigured": true,
+  "cloudBackend": "Supabase",
+  "entry": "index.html",
+  "databasePrefix": "days27_",
+  "storageBucket": "days27_private",
+  "cloudConfigProvided": true,
+  "cloudVerified": false,
+  "correctedStickers": [
+    "happy",
+    "pass",
+    "anniversary"
+  ]
+}
